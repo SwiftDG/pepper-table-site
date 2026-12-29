@@ -8,7 +8,7 @@ A responsive, static restaurant website concept built around an illustrative Nig
 - `menu.html`: seven sample dishes, live text search, category filters, result count, and empty state.
 - `story.html`: the idea behind the concept.
 - `styles.css` and `script.js`: responsive design and menu/navigation behavior. No dependencies or build step.
-- `assets/`: optimized WebP food imagery and SVG favicon. The food photographs are AI-generated illustrations of jollof with chicken and plantain, egusi with pounded yam, and grilled tilapia. They do not depict a real kitchen or product.
+- `assets/`: optimized WebP food imagery and SVG favicon. The food photographs are real, free-licence Pexels photographs of jollof with grilled chicken, egusi soup and grilled tilapia, credited at the end of this file. They are stock photographs, so they do not depict a real kitchen or product.
 
 ## Run and deploy
 
