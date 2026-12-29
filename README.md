@@ -30,4 +30,15 @@ The `gh repo create` command requires GitHub CLI authentication. If this reposit
 
 ## Turning this into a real restaurant site
 
-Replace the fictional name, sample menu and generated images with approved business content; verify every price, ingredient and allergen statement. Add real contact, address, hours, ordering and reservation links only after the service exists and works. On the final domain, add canonical URLs, an accurate sitemap and `robots.txt`, relevant social preview images, and truthful Restaurant structured data. Submit the sitemap in Google Search Console and test real pages on mobile and with a keyboard. Search visibility depends on crawlability and relevance; indexing and ranking are not guaranteed.
+Replace the fictional name, sample menu and stock photos with approved business content; verify every price, ingredient and allergen statement. Add real contact, address, hours, ordering and reservation links only after the service exists and works. On the final domain, add canonical URLs, an accurate sitemap and `robots.txt`, relevant social preview images, and truthful Restaurant structured data. Submit the sitemap in Google Search Console and test real pages on mobile and with a keyboard. Search visibility depends on crawlability and relevance; indexing and ranking are not guaranteed.
+
+## Photos
+
+The dish photos are real, free-licence photographs from Pexels, used under the Pexels licence (free for commercial use, no attribution required). They are credited here anyway, and cropped and re-encoded as WebP at the sizes the layout uses.
+
+- Hero, jollof with grilled fish and skewers: https://www.pexels.com/photo/rice-with-fish-and-vegetables-on-a-serving-dish-13915043/
+- Jollof and grilled chicken: https://www.pexels.com/photo/grilled-chicken-with-jollof-rice-and-vegetables-40262791/
+- Egusi soup: https://www.pexels.com/photo/spicy-nigerian-egusi-soup-in-red-bowl-35490114/
+- Grilled tilapia: https://www.pexels.com/photo/grilled-tilapia-with-fresh-herbs-on-plate-36378588/
+
+Nothing on this site is an AI-generated image.
