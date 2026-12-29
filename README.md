@@ -39,6 +39,6 @@ The dish photos are real, free-licence photographs from Pexels, used under the P
 - Hero, jollof with grilled fish and skewers: https://www.pexels.com/photo/rice-with-fish-and-vegetables-on-a-serving-dish-13915043/
 - Jollof and grilled chicken: https://www.pexels.com/photo/grilled-chicken-with-jollof-rice-and-vegetables-40262791/
 - Egusi soup: https://www.pexels.com/photo/spicy-nigerian-egusi-soup-in-red-bowl-35490114/
-- Grilled tilapia: https://www.pexels.com/photo/grilled-tilapia-with-fresh-herbs-on-plate-36378588/
+- Grilled tilapia: https://www.pexels.com/photo/grilled-whole-fish-with-herbs-on-white-plate-36378587/
 
 Nothing on this site is an AI-generated image.
